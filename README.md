@@ -1,4 +1,14 @@
 <div align="center">
+  
+# AI Dev Guy | Agency 🏢
+<br/>
+<br/>
+<img width="982" height="582" alt="image" src="https://github.com/user-attachments/assets/b77ca729-2c64-4277-81a4-bb10d5e175ea" />
+
+<a href="https://www.facebook.com/profile.php?id=61567500516238" target="_blank">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+</a>
+<br/>
 
 # Nawaf Rayhan
 
@@ -85,15 +95,6 @@
   
 <br/>
 
-## My Agency on FaceBook 🏢
-### @nawaf-rayhan
-
-<img width="982" height="582" alt="image" src="https://github.com/user-attachments/assets/b77ca729-2c64-4277-81a4-bb10d5e175ea" />
-
-<a href="https://www.facebook.com/profile.php?id=61567500516238" target="_blank">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-<br/>
 
   
 ## 🏆 My Certifications
