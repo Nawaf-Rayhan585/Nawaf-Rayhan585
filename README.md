@@ -141,45 +141,6 @@
 
 </div>
 
----
-
-<div align="center">
-
-## 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🚀 Fullstack MERN Bloging Website</h3>
-<div align="center">
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExczU3dmZhMG05M3Z6eXNoZXU5MXU4ZzJmdG9qdmh3aGc1eXFqanJpbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fcU03QTYVVcJs1jKIa/giphy.gif" width="200" alt="Project Alpha"/>
-<br><br>
-<p>
-<a href="https://github.com/Nawaf-Rayhan585/MERN-Blog-project-Frontend" target="_blank">
-<img src="https://img.shields.io/badge/Source%20Code-1c1c1c?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-</div>
-</td>
-<td width="50%">
-<h3 align="center">🎯 AI/ML (RAG) Document Assistant</h3>
-<div align="center">
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmt3Zmdpb28wMml0dGkzdHUyNmN3dGZoa3ZiMzc5MXU3dWwxN2N0NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/SlKBbQNNZNfcPRWYW7/giphy.gif" width="225" alt="Project Beta"/>
-<br><br>
-<p>
-<a href="https://github.com/Nawaf-Rayhan585/AI-Doc-Q-A-RAG" target="_blank">
-<img src="https://img.shields.io/badge/Source%20Code-1c1c1c?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-</div>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
 <div align="center">
 
 ## 🌐 Connect & Collaborate
@@ -216,8 +177,8 @@
 
 ```javascript
 const nawafRayhan = {
-    expertise: ["JavaScript", "React", "Node.js", "MERN Stack", "Python", "AI Development"],
-    services: ["Full Stack Development", "API Design", "Database Architecture", "AI Integration"],
+    expertise: ["JavaScript", "React", "Node.js", "MERN Stack", "Python", "AI Development", "Computer Vision"],
+    services: ["Full Stack Development", "API Design", "Computer Vision", "AI/ML"],
     motto: "Turning ideas into digital reality, one line of code at a time ✨"
 }
 ```
