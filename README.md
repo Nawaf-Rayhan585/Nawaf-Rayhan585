@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img width="1774" height="1200" alt="AI Dev Guy" src="https://github.com/user-attachments/assets/42676647-23f9-4855-9e48-a524b428a001" />
+<img width="1774" height="1200" alt="AI Dev Guy (1)" src="https://github.com/user-attachments/assets/1dcb2d6a-5519-4c27-a6cf-1964257cf6f3" />
 
 <br/>
 
