@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![Uploading image.png…]()
+<img width="1012" height="680" alt="image" src="https://github.com/user-attachments/assets/9d33cde5-ae43-4d54-ae57-58647a2c3bb4" />
 
 <br/>
 
