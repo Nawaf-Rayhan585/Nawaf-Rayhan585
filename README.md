@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1012" height="680" alt="Nawaf Rayhan banner" src="https://github.com/user-attachments/assets/9d33cde5-ae43-4d54-ae57-58647a2c3bb4" />
+<img width="1012" height="680" alt="banner-26k-dark-glow-soft" src="https://github.com/user-attachments/assets/14c52407-4a18-4448-a560-c5ed8788135f" />
 
 <br/>
 
